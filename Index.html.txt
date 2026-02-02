@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Digital Pratique – Portfolio Job-Ready</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0066FF;
+            --accent: #FF6B35;
+            --dark: #0F172A;
+            --gray: #64748B;
+            --light: #F8FAFC;
+            --white: #FFFFFF;
+        }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            font-family: 'Work Sans', sans-serif;
+            color: var(--dark);
+            background: var(--light);
+            line-height: 1.6;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        header {
+            background: var(--white);
+            border-bottom: 1px solid rgba(0,102,255,0.1);
+            position: sticky; top:0; z-index:100;
+            backdrop-filter: blur(10px);
+        }
+        .hero {
+            text-align: center;
+            padding: 100px 20px 80px;
+            background: linear-gradient(135deg, #f0f7ff 0%, #e6f0ff 100%);
+        }
+        .hero h1 {
+            font-family: 'DM Serif Display', serif;
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            margin-bottom: 1rem;
+            color: var(--dark);
+        }
+        .hero p { font-size: 1.3rem; color: var(--gray); max-width: 700px; margin: 0 auto 2rem; }
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 16px 40px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+        .btn:hover { background: #0055dd; transform: translateY(-2px); }
+        .modules-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 30px;
+            padding: 60px 0;
+        }
+        .module-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+        .module-card:hover { transform: translateY(-8px); box-shadow: 0 12px 40px rgba(0,102,255,0.15); }
+        .module-header { background: var(--primary); color: white; padding: 20px; text-align: center; font-size: 1.4rem; font-weight: 600; }
+        .module-content { padding: 24px; }
+        .steps { margin: 1.5rem 0; }
+        .steps li { margin-bottom: 1rem; padding-left: 1.5rem; position: relative; }
+        .steps li::before { content: "→"; position: absolute; left: 0; color: var(--accent); font-weight: bold; }
+        .resource-link { color: var(--primary); font-weight: 500; text-decoration: none; }
+        .resource-link:hover { text-decoration: underline; }
+        #search-bar {
+            width: 100%;
+            padding: 16px;
+            font-size: 1.1rem;
+            border: 2px solid #e2e8f0;
+            border-radius: 50px;
+            margin: 40px 0 20px;
+        }
+        #dashboard, #resources, #contact {
+            padding: 80px 0;
+            background: white;
+            margin: 40px 0;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+        }
+        .progress-bar {
+            height: 20px;
+            background: #e2e8f0;
+            border-radius: 10px;
+            margin: 20px 0;
+            overflow: hidden;
+        }
+        .progress-fill {
+            height: 100%;
+            background: var(--primary);
+            width: 0%;
+            transition: width 0.6s ease;
+        }
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background: var(--dark);
+            color: white;
+        }
+        form { display: grid; gap: 16px; max-width: 500px; margin: 0 auto; }
+        input, textarea {
+            padding: 12px;
+            border: 1px solid #d1d5db;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+        @media (max-width: 768px) {
+            .hero { padding: 80px 20px 60px; }
+            .modules-grid { gap: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h2 style="padding:20px 0; font-family:'DM Serif Display',serif; font-size:2rem; color:var(--primary);">Marketing Digital Pratique</h2>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Apprends le marketing digital en faisant.<br>Pas de blabla. Un vrai portfolio en 3 mois.</h1>
+            <p>Meta Ads, Emailing, Funnels, SEO action, Analytics… 100 % pratique avec les outils pros gratuits. Construis ton book embauchable/freelance dès maintenant.</p>
+            <a href="#modules" class="btn">COMMENCER GRATUITEMENT MAINTENANT</a>
+        </div>
+    </section>
+
+    <div class="container">
+        <input type="text" id="search-bar" placeholder="Rechercher un module, outil ou ressource...">
+
+        <section id="modules">
+            <h2 style="text-align:center; font-size:2.5rem; margin:60px 0 40px; font-family:'DM Serif Display',serif;">Tes 6 modules 100 % action</h2>
+            <div class="modules-grid">
+
+                <div class="module-card" data-module="1">
+                    <div class="module-header">Module 1 – Meta Ads (Facebook & Instagram)</div>
+                    <div class="module-content">
+                        <p><strong>Livrable final :</strong> 1 campagne live + rapport résultats + créas Canva</p>
+                        <ul class="steps">
+                            <li>Crée ton Business Manager Meta</li>
+                            <li>Ajoute une page Facebook + compte Instagram pro</li>
+                            <li>Installe le Pixel Meta sur un site test (ou Systeme.io)</li>
+                            <li>Crée une audience personnalisée + lookalike</li>
+                            <li>Conçois 3 créas pub dans Canva</li>
+                            <li>Lance une campagne boost + Ads Manager (budget 10-20 €)</li>
+                            <li>Analyse résultats après 3-7 jours</li>
+                            <li>Ajoute tout à ton portfolio</li>
+                        </ul>
+                        <p>Ressource clé : <a href="https://www.youtube.com/watch?v=6YZKd1gMQBg" target="_blank" class="resource-link">Meilleur tuto Meta Ads 2026 (Andromeda)</a></p>
+                        <label><input type="checkbox" class="module-check" data-id="1"> Terminé – Ajouter au portfolio</label>
+                    </div>
+                </div>
+
+                <div class="module-card" data-module="2">
+                    <div class="module-header">Module 2 – Email Marketing rentable</div>
+                    <div class="module-content">
+                        <p><strong>Livrable :</strong> Séquence automatisée 3-5 emails + 1 campagne envoyée + stats</p>
+                        <ul class="steps">
+                            <li>Crée un compte Brevo gratuit</li>
+                            <li>Importe ou crée une liste contacts test</li>
+                            <li>Crée un template email pro</li>
+                            <li>Configure une séquence welcome automation</li>
+                            <li>Envoie une newsletter test</li>
+                            <li>Segmente ta liste + analyse stats</li>
+                            <li>Respecte RGPD (double opt-in, mentions)</li>
+                        </ul>
+                        <p>Ressource : <a href="https://www.youtube.com/watch?v=0qMZRlSj2HY" target="_blank" class="resource-link">Tutoriel Brevo débutants 2026</a></p>
+                        <label><input type="checkbox" class="module-check" data-id="2"> Terminé</label>
+                    </div>
+                </div>
+
+                <div class="module-card" data-module="3">
+                    <div class="module-header">Module 3 – Landing Pages & Funnels</div>
+                    <div class="module-content">
+                        <p><strong>Livrable :</strong> 1 funnel complet publié (capture → vente → merci)</p>
+                        <ul class="steps">
+                            <li>Inscris-toi sur Systeme.io (plan gratuit)</li>
+                            <li>Crée un tunnel : page capture + page vente</li>
+                            <li>Ajoute formulaire + paiement test</li>
+                            <li>Personnalise avec ton branding Canva</li>
+                            <li>Configure automation email post-achat</li>
+                            <li>Publie et teste le funnel</li>
+                        </ul>
+                        <p>Ressource : <a href="https://www.youtube.com/watch?v=XsWnpA9d498" target="_blank" class="resource-link">Formation tunnel Systeme.io 2026</a></p>
+                        <label><input type="checkbox" class="module-check" data-id="3"> Terminé</label>
+                    </div>
+                </div>
+
+                <div class="module-card" data-module="4">
+                    <div class="module-header">Module 4 – SEO pratique</div>
+                    <div class="module-content">
+                        <p><strong>Livrable :</strong> Rapport audit + 3 contenus optimisés + GSC configuré</p>
+                        <ul class="steps">
+                            <li>Utilise Semrush/Ubersuggest free pour mots-clés</li>
+                            <li>Audite un site test (ou le tien)</li>
+                            <li>Optimise title/meta + headings + alt images</li>
+                            <li>Crée 3 articles optimisés</li>
+                            <li>Configure Google Search Console</li>
+                            <li>Soumets sitemap + demande indexation</li>
+                        </ul>
+                        <p>Ressource : <a href="https://www.youtube.com/watch?v=ji2BnSa9Gzs" target="_blank" class="resource-link">Guide SEO Semrush débutants 2026</a></p>
+                        <label><input type="checkbox" class="module-check" data-id="4"> Terminé</label>
+                    </div>
+                </div>
+
+                <div class="module-card" data-module="5">
+                    <div class="module-header">Module 5 – Analytics & Tracking GA4</div>
+                    <div class="module-content">
+                        <p><strong>Livrable :</strong> GA4 configuré + rapport mensuel type</p>
+                        <ul class="steps">
+                            <li>Crée propriété GA4</li>
+                            <li>Installe tag (via GTM ou direct)</li>
+                            <li>Configure events clés (clics, scrolls, conversions)</li>
+                            <li>Crée rapports personnalisés</li>
+                            <li>Connecte Search Console + Meta</li>
+                            <li>Exporte un rapport PDF</li>
+                        </ul>
+                        <p>Ressource : <a href="https://www.youtube.com/watch?v=-Y-RQtYLpHM" target="_blank" class="resource-link">GA4 tuto complet 2026</a></p>
+                        <label><input type="checkbox" class="module-check" data-id="5"> Terminé</label>
+                    </div>
+                </div>
+
+                <div class="module-card" data-module="6">
+                    <div class="module-header">Module 6 – Contenu & Canva pro</div>
+                    <div class="module-content">
+                        <p><strong>Livrable :</strong> Pack 20 visuels + calendrier contenu 30 jours</p>
+                        <ul class="steps">
+                            <li>Crée kit marque dans Canva</li>
+                            <li>Conçois posts Instagram/FB + stories</li>
+                            <li>Fais miniatures YouTube + bannières</li>
+                            <li>Crée visuels Meta Ads</li>
+                            <li>Planifie calendrier 30 jours</li>
+                            <li>Exporte pack portfolio</li>
+                        </ul>
+                        <p>Ressource : <a href="https://www.youtube.com/watch?v=32kukEoYk60" target="_blank" class="resource-link">Guide Canva complet 2026 (français)</a></p>
+                        <label><input type="checkbox" class="module-check" data-id="6"> Terminé</label>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="dashboard">
+            <div class="container">
+                <h2 style="text-align:center; font-size:2.5rem; margin-bottom:40px;">Ton Dashboard</h2>
+                <p style="text-align:center; font-size:1.3rem;">Progression globale :</p>
+                <div class="progress-bar"><div class="progress-fill" id="progress-fill">0%</div></div>
+                <p id="progress-text" style="text-align:center; font-weight:600;">0/6 modules terminés – Prêt à postuler : Non</p>
+                <div id="portfolio-list" style="margin-top:40px;">
+                    <h3>Mes projets portfolio</h3>
+                    <ul id="portfolio-items"></ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="resources">
+            <div class="container">
+                <h2 style="text-align:center; font-size:2.5rem; margin-bottom:40px;">Bibliothèque de ressources</h2>
+                <ul style="list-style:none; font-size:1.1rem;">
+                    <li>→ <a href="https://academy.hubspot.com" target="_blank" class="resource-link">HubSpot Academy (certifs gratuites)</a></li>
+                    <li>→ <a href="https://analytics.google.com/analytics/academy" target="_blank" class="resource-link">Google Analytics Academy</a></li>
+                    <li>→ <a href="https://academy.brevo.com" target="_blank" class="resource-link">Brevo Academy</a></li>
+                    <li>→ <a href="https://www.canva.com/learn" target="_blank" class="resource-link">Canva Design School</a></li>
+                    <li>→ Playlists YouTube : Neil Patel, HubSpot, Metics Media</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h2 style="text-align:center; font-size:2.5rem; margin-bottom:40px;">Besoin d'aide ? Contacte-moi</h2>
+                <p style="text-align:center; margin-bottom:30px;">Email : <strong>bdoumbouya045@gmail.com</strong><br>Tél : <strong>+33 7 58 30 20 15</strong></p>
+                <form action="mailto:bdoumbouya045@gmail.com" method="post" enctype="text/plain">
+                    <input type="text" name="nom" placeholder="Ton nom" required>
+                    <input type="email" name="email" placeholder="Ton email" required>
+                    <textarea name="message" rows="6" placeholder="Ton message (problème module, question portfolio...)" required></textarea>
+                    <button type="submit" class="btn" style="width:100%;">Envoyer</button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 – Marketing Digital Pratique. 100 % action, 0 % théorie. Construis ton futur.</p>
+    </footer>
+
+    <script>
+        const checkboxes = document.querySelectorAll('.module-check');
+        const progressFill = document.getElementById('progress-fill');
+        const progressText = document.getElementById('progress-text');
+        const portfolioItems = document.getElementById('portfolio-items');
+
+        function updateProgress() {
+            const checked = Array.from(checkboxes).filter(cb => cb.checked).length;
+            const percent = Math.round((checked / 6) * 100);
+            progressFill.style.width = percent + '%';
+            progressFill.textContent = percent + '%';
+            progressText.textContent = `${checked}/6 modules terminés – Prêt à postuler : ${checked >= 4 ? 'OUI 🚀' : 'Non'}`;
+
+            // Portfolio
+            portfolioItems.innerHTML = '';
+            checkboxes.forEach(cb => {
+                if (cb.checked) {
+                    const title = cb.closest('.module-content').querySelector('p strong').textContent;
+                    const li = document.createElement('li');
+                    li.textContent = title;
+                    portfolioItems.appendChild(li);
+                }
+            });
+            localStorage.setItem('completedModules', JSON.stringify(Array.from(checkboxes).map(cb => cb.checked)));
+        }
+
+        // Load saved progress
+        const saved = localStorage.getItem('completedModules');
+        if (saved) {
+            const completed = JSON.parse(saved);
+            checkboxes.forEach((cb, i) => { if (completed[i]) cb.checked = true; });
+            updateProgress();
+        }
+
+        checkboxes.forEach(cb => cb.addEventListener('change', updateProgress));
+
+        // Recherche simple
+        const searchInput = document.getElementById('search-bar');
+        const cards = document.querySelectorAll('.module-card');
+        searchInput.addEventListener('input', e => {
+            const term = e.target.value.toLowerCase();
+            cards.forEach(card => {
+                const text = card.textContent.toLowerCase();
+                card.style.display = text.includes(term) ? 'block' : 'none';
+            });
+        });
+    </script>
+
+</body>
+</html>
